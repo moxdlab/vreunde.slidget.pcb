@@ -1813,10 +1813,10 @@
 		)
 	)
 	(junction
-		(at 156.21 62.23)
+		(at 160.02 62.23)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "57446fb0-3bee-492b-8466-46d1bf3c5fc0")
+		(uuid "3c5b6c6c-83fb-4843-b969-fb26165d445c")
 	)
 	(junction
 		(at 157.48 66.04)
@@ -1825,10 +1825,10 @@
 		(uuid "a0cfaf0a-fde0-48c0-a75e-866273bd8a5c")
 	)
 	(junction
-		(at 160.02 62.23)
+		(at 156.21 62.23)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "bf58a087-1570-4e04-a835-bcbf4741d409")
+		(uuid "f28a9076-a1fc-4613-9347-48c63f9540e5")
 	)
 	(no_connect
 		(at 154.94 81.28)
@@ -1946,16 +1946,6 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 58.42) (xy 160.02 62.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1ad13040-2647-4f1e-8924-c0d400d14703")
-	)
-	(wire
-		(pts
 			(xy 130.81 71.12) (xy 130.81 81.28)
 		)
 		(stroke
@@ -1993,6 +1983,16 @@
 			(type default)
 		)
 		(uuid "273cf3c2-f4de-44d9-97de-8c64321b6467")
+	)
+	(wire
+		(pts
+			(xy 156.21 93.98) (xy 156.21 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "28ab8e03-fee3-4b25-a4e4-718c6295275e")
 	)
 	(wire
 		(pts
@@ -2066,13 +2066,13 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 62.23) (xy 156.21 93.98)
+			(xy 156.21 62.23) (xy 160.02 62.23)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "4cbcdd49-9d9a-4554-b3c3-ed54f486dd30")
+		(uuid "4c79285a-5aa9-4afd-8d8a-09689e3ac56e")
 	)
 	(wire
 		(pts
@@ -2146,16 +2146,6 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 62.23) (xy 156.21 62.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6032018d-1706-47b5-a12a-ab7e31d0c101")
-	)
-	(wire
-		(pts
 			(xy 158.75 96.52) (xy 144.78 96.52)
 		)
 		(stroke
@@ -2193,16 +2183,6 @@
 			(type default)
 		)
 		(uuid "7ee85b79-7a8a-4e36-a38a-5876f3f7fc35")
-	)
-	(wire
-		(pts
-			(xy 160.02 62.23) (xy 161.29 62.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "84ec4d8a-727b-4bfc-a6ec-bbbeb28f6236")
 	)
 	(wire
 		(pts
@@ -2246,16 +2226,6 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 62.23) (xy 160.02 62.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a8e01b38-7b3b-4e97-bfe7-faa28c5ba114")
-	)
-	(wire
-		(pts
 			(xy 173.99 71.12) (xy 130.81 71.12)
 		)
 		(stroke
@@ -2296,6 +2266,16 @@
 	)
 	(wire
 		(pts
+			(xy 154.94 62.23) (xy 156.21 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b84f3921-c618-46cb-91b8-2485496cb538")
+	)
+	(wire
+		(pts
 			(xy 147.32 104.14) (xy 144.78 104.14)
 		)
 		(stroke
@@ -2313,6 +2293,16 @@
 			(type default)
 		)
 		(uuid "c3aa62c8-d623-4cf2-b634-01aacb3ca623")
+	)
+	(wire
+		(pts
+			(xy 160.02 58.42) (xy 160.02 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c6c858d5-0faa-4463-a556-d66ad5ff2f3f")
 	)
 	(wire
 		(pts
@@ -2393,6 +2383,16 @@
 			(type default)
 		)
 		(uuid "e197e45a-1ec0-43b8-89b4-67e3a5eebe72")
+	)
+	(wire
+		(pts
+			(xy 160.02 62.23) (xy 161.29 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5d355a6-0854-45ef-a3fc-f5432bb96f0f")
 	)
 	(symbol
 		(lib_name "TB6612FNG_Dual_Motor_Driver_Carrier_1")
