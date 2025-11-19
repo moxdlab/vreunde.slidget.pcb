@@ -1385,6 +1385,17 @@
 			(uuid "f26a41ac-e78a-4d00-bb23-9abc8b16db61")
 		)
 		(embedded_fonts no)
+		(model "C:/Users/Michel/Repos/KiCad Lib/3D Models/SW-DTSA-62K-V.stp"
+			(offset
+				(xyz 3.5 -2.5 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -0 -0 -0)
+			)
+		)
 	)
 	(footprint "Connector_JST:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal"
 		(layer "F.Cu")
