@@ -1,7 +1,0 @@
-﻿Designator,Footprint,Quantity,Value,LCSC Part #
-J1,CONN4_SA-62K-V_DIP,1,DTSA-62K-V,
-J3,JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal,1,Conn_01x02_Socket,
-J4,PinHeader_1x03_P2.54mm_Vertical,1,Conn_01x03_Socket,
-J5,PinHeader_1x06_P2.54mm_Vertical,1,Conn_01x06_Socket,
-U1,MCU_Seeed_ESP32C3,1,XIAO-ESP32C3,
-U2,Pololu_Breakout-16_15.2x20.3mm_smd,1,TB6612FNG,
