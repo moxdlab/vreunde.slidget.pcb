@@ -2453,7 +2453,18 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -0)
+			)
+		)
+		(model "C:/Users/Michel/Repos/KiCad Lib/3D Models/Seeed Studio XIAO-ESP32-C3.step"
+			(offset
+				(xyz 6 -2 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 -0 -90)
 			)
 		)
 	)
